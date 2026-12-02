@@ -38,15 +38,19 @@ wp-config.php
 .idea
 .DS_Store
 
+# Cache
+/wp-content/cache/
+/wp-content/advanced-cache.php
+/wp-content/wp-cache-config.php
+
 # All plugins
-#
-# Note: If you wish to whitelist plugins,
-# uncomment the next line
 /wp-content/plugins
 /wp-content/plugins/*
 
-# All themes
-#
-# Note: If you wish to whitelist themes,
-# uncomment the next line
-#/wp-content/themes
+# Must-Use plugins (only whitelist hardening-login.php)
+/wp-content/mu-plugins/*
+!/wp-content/mu-plugins/hardening-login.php
+
+# All themes (only whitelist child theme: blocksy-child)
+/wp-content/themes/*
+!/wp-content/themes/blocksy-child/

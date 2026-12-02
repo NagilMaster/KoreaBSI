@@ -64,7 +64,7 @@ if ($page_structure === 'none' || blocksy_post_uses_vc()) {
     <!-- 🔲 반투명 오버레이 -->
     <div class="videoOverlay"></div>
     <div id="introLogo">
-        <img src="/wp-content/themes/blocksy-child/assets/images/logo/korea-bsi-logo-white-color.png" alt="Site Logo">
+        <img src="/wp-content/themes/blocksy-child/assets/images/logo/korea-bsi-logo-white-color.webp" alt="Site Logo">
     </div>
     <div id="revealMask"></div>
 </div>
